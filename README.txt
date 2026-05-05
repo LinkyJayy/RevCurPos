@@ -18,10 +18,13 @@ What can this be Used For?
 I use it for preventing my recordings having my cursor teleport.
 
 Will you be planning to make a macOS and Linux Port?
-No. I think you might be able to run it in linux via Wine API though
+No. I think you might be able to run it in linux and macOS via Wine API though
 
 Is the .exe self contained?
 Yes. It is self contained
 
 Did you make the icon?
 Yes. I made it in PhotoShop
+
+It says Smart App Control blocked it, is it malware? How can I fix it?
+It's not malware, it just falsely flagged it. To fix it, try disabling smart app control and that might fix it
